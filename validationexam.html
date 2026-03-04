@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Student Registration Form</title>
+</head>
+<body>
+<h1>Student Registration Form</h1>
+<form id="registrationForm">
+<p>
+<label for="fullName">Full Name:</label>
+<br>
+<input type="text" id="fullName" name="fullName" placeholder="Enter
+student's full name">
+</p>
+<p>
+<label>Date of Birth:</label>
+<input type="date" id="bday" name="bday" />
+</p>
+<p>
+<label>Gender:</label>
+<input type="radio" name="gender" value="Male"> Male
+<input type="radio" name="gender" value="Female"> Female
+</p>
+
+<label for="religion">Religion:</label>
+<select name="religion" id="religion">
+    <option value="islam">Islam</option>
+    <option value="christian">Christian</option>
+    <option value="jew">Judaism</option>
+    <option value="Hindu">Hindu</option>
+    <option value="buddhism">Buddha</option>
+    <option value="konghucu">Kong Hucu</option>
+    <option value="buddhism">Others</option>
+    <option value="buddhism">None</option>
+  </select>
+<p>
+<label for="question">How did you know about SMK Telkom Malang?</label>
+<br>
+<input type="checkbox" class="question" value="bro"> Brochure <br>
+<input type="checkbox" class="schedule" value="news"> Newspaper <br>
+<input type="checkbox" class="schedule" value="ban"> Banner <br>
+<input type="checkbox" class="schedule" value="web"> Website <br>
+<input type="checkbox" class="schedule" value="mate"> Friends
+</p>
+
+<p>
+<button type="submit">Submit</button>
+<button type="reset">Cancel</button>
+</p>
+
+</form>
+<p id="feedback"></p>
+<script src="casescriptexample.js"></script>
+</body>
+</html>
